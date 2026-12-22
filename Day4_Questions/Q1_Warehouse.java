@@ -44,6 +44,8 @@ public class Q1_Warehouse {
         System.out.print(matrix[i][right]+" ");
       }
       right--;
+
+      
       if(top<=bottom){
         for(int i=right;i>=left;i--){
           System.out.print(matrix[bottom][i]+" ");
